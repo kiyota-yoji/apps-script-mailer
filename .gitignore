@@ -1,0 +1,6 @@
+pycache/
+*.pyc
+dist/
+build/
+*.egg-info/
+.clasprc.json

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "apps-script-mailer"
+version = "0.1.0"
+description = "Send Gmail with attachments via a Google Apps Script Web App (from Python)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Your Name"}]
+keywords = ["gmail", "apps script", "google apps script", "web app", "email", "attachments"]
+dependencies = [
+  "requests>=2.31.0",
+]
+
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Communications :: Email",
+]
+
+[project.urls]
+Homepage = "https://example.com"
+
+[project.scripts]
+apps-script-mailer = "apps_script_mailer.cli:main"
